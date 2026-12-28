@@ -1,0 +1,2 @@
+# Cricket Auction runs without any package. Pillow adds JPG, WEBP and BMP pictures and smoother image quality.
+Pillow>=10.0
